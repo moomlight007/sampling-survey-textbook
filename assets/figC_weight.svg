@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+  <rect x="0" y="0" width="960" height="210" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g>
+    <rect x="30" y="70" width="190" height="70" rx="8" fill="#EDEDED" stroke="#333" stroke-width="1"/>
+    <text x="125" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">设计权</text>
+    <text x="125" y="124" text-anchor="middle" font-size="12" fill="#333">1/π_i</text>
+  </g>
+  <line x1="222" y1="105" x2="288" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="294" y="70" width="190" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="389" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">无回答调整</text>
+    <text x="389" y="124" text-anchor="middle" font-size="12" fill="#333">× 1/回答率</text>
+  </g>
+  <line x1="486" y1="105" x2="552" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="558" y="70" width="190" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="653" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">校准因子</text>
+    <text x="653" y="124" text-anchor="middle" font-size="12" fill="#333">对齐总体边际</text>
+  </g>
+  <line x1="750" y1="105" x2="816" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="822" y="70" width="110" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="877" y="100" text-anchor="middle" font-size="14" font-weight="bold" fill="#222">最终权数</text>
+    <text x="877" y="124" text-anchor="middle" font-size="12" fill="#333">三因子连乘</text>
+  </g>
+  <text x="480" y="178" text-anchor="middle" font-size="12" fill="#555">加权后的权数之和应接近目标总体规模；极端权数在校准阶段控制并修剪</text>
+</svg>

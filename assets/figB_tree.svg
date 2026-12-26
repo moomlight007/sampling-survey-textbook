@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+  <rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#333333"/>
+    </marker>
+  </defs>
+  <text x="450" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">按四个问题判型</text>
+
+  <rect x="20" y="55" width="230" height="56" rx="8" fill="#EDEDED" stroke="#333" stroke-width="1"/>
+  <text x="135" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">问题 1</text>
+  <text x="135" y="100" text-anchor="middle" font-size="12" fill="#333">入样概率与规模成比例？</text>
+  <line x1="252" y1="83" x2="330" y2="83" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="336" y="55" width="260" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="466" y="80" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">不等概分支</text>
+  <text x="466" y="100" text-anchor="middle" font-size="12" fill="#333">放回 PPS / 不放回 πPS</text>
+  <line x1="598" y1="83" x2="676" y2="83" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="682" y="55" width="196" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="780" y="80" text-anchor="middle" font-size="12" fill="#333">p_i = M_i/M_0</text>
+  <text x="780" y="100" text-anchor="middle" font-size="12" fill="#333">先问放回与否</text>
+
+  <rect x="20" y="140" width="230" height="56" rx="8" fill="#EDEDED" stroke="#333" stroke-width="1"/>
+  <text x="135" y="165" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">问题 2</text>
+  <text x="135" y="185" text-anchor="middle" font-size="12" fill="#333">各层 N_h、n_h 已知？</text>
+  <line x1="252" y1="168" x2="330" y2="168" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="336" y="140" width="260" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="466" y="165" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">分层随机抽样</text>
+  <text x="466" y="185" text-anchor="middle" font-size="12" fill="#333">层权用总体值</text>
+  <line x1="598" y1="168" x2="676" y2="168" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="682" y="140" width="196" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="780" y="165" text-anchor="middle" font-size="12" fill="#333">ȳ_st = Σ W_h ȳ_h</text>
+  <text x="780" y="185" text-anchor="middle" font-size="12" fill="#333">逐层列方差</text>
+
+  <rect x="20" y="225" width="230" height="56" rx="8" fill="#EDEDED" stroke="#333" stroke-width="1"/>
+  <text x="135" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">问题 3</text>
+  <text x="135" y="270" text-anchor="middle" font-size="12" fill="#333">以群为单位？群内全查还是再抽户</text>
+  <line x1="252" y1="253" x2="330" y2="253" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="336" y="225" width="126" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="399" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">整群</text>
+  <text x="399" y="270" text-anchor="middle" font-size="12" fill="#333">群内全查</text>
+  <line x1="464" y1="253" x2="494" y2="253" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="500" y="225" width="126" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="563" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">两阶段</text>
+  <text x="563" y="270" text-anchor="middle" font-size="12" fill="#333">抽群再抽户</text>
+  <line x1="628" y1="253" x2="676" y2="253" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="682" y="225" width="196" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="780" y="250" text-anchor="middle" font-size="12" fill="#333">V = V_1 + V_2</text>
+  <text x="780" y="270" text-anchor="middle" font-size="12" fill="#333">两个 π 连乘</text>
+
+  <rect x="20" y="310" width="230" height="56" rx="8" fill="#EDEDED" stroke="#333" stroke-width="1"/>
+  <text x="135" y="335" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">问题 4</text>
+  <text x="135" y="355" text-anchor="middle" font-size="12" fill="#333">等距抽取，随机起点？</text>
+  <line x1="252" y1="338" x2="330" y2="338" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="336" y="310" width="126" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="399" y="335" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">系统抽样</text>
+  <text x="399" y="355" text-anchor="middle" font-size="12" fill="#333">k = N/n</text>
+  <line x1="464" y1="338" x2="494" y2="338" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="500" y="310" width="126" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="563" y="335" text-anchor="middle" font-size="13" font-weight="bold" fill="#222">简单随机</text>
+  <text x="563" y="355" text-anchor="middle" font-size="12" fill="#333">其余情形</text>
+  <line x1="628" y1="338" x2="676" y2="338" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <rect x="682" y="310" width="196" height="56" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+  <text x="780" y="335" text-anchor="middle" font-size="12" fill="#333">V = (1-f) s²/n</text>
+  <text x="780" y="355" text-anchor="middle" font-size="12" fill="#333">注意是否需校正</text>
+
+  <text x="450" y="405" text-anchor="middle" font-size="12" fill="#555">组合设计先在图上找到每个阶段的起点，再把两级 π 连乘</text>
+</svg>

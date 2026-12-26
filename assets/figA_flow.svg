@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+  <rect x="0" y="0" width="960" height="220" fill="#ffffff"/>
+  <defs>
+    <marker id="ar" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 Z" fill="#333333"/>
+    </marker>
+  </defs>
+  <g>
+    <rect x="10" y="70" width="140" height="70" rx="8" fill="#EDEDED" stroke="#333" stroke-width="1"/>
+    <text x="80" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">A 定入样概率</text>
+    <text x="80" y="124" text-anchor="middle" font-size="12" fill="#333">π</text>
+  </g>
+  <line x1="152" y1="105" x2="160" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="164" y="70" width="140" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="234" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">B 定权数</text>
+    <text x="234" y="124" text-anchor="middle" font-size="12" fill="#333">d = 1/π</text>
+  </g>
+  <line x1="306" y1="105" x2="314" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="318" y="70" width="140" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="388" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">C 点估计</text>
+    <text x="388" y="124" text-anchor="middle" font-size="12" fill="#333">Σ y/π</text>
+  </g>
+  <line x1="460" y1="105" x2="468" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="472" y="70" width="140" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="542" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">D 方差分解</text>
+    <text x="542" y="124" text-anchor="middle" font-size="12" fill="#333">按阶段相加</text>
+  </g>
+  <line x1="614" y1="105" x2="622" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="626" y="70" width="140" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="696" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">E 区间与检验</text>
+    <text x="696" y="124" text-anchor="middle" font-size="12" fill="#333">同一个 se</text>
+  </g>
+  <line x1="768" y1="105" x2="776" y2="105" stroke="#333" stroke-width="1" marker-end="url(#ar)"/>
+  <g>
+    <rect x="780" y="70" width="140" height="70" rx="8" fill="#ffffff" stroke="#333" stroke-width="1"/>
+    <text x="850" y="100" text-anchor="middle" font-size="15" font-weight="bold" fill="#222">F 反算与修正</text>
+    <text x="850" y="124" text-anchor="middle" font-size="12" fill="#333">样本量 / deff</text>
+  </g>
+  <text x="480" y="185" text-anchor="middle" font-size="12" fill="#555">卡住时回到图上看当前处在哪一步，而不是回想某道做过的题</text>
+</svg>
