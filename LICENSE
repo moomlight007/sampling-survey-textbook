@@ -1,21 +1,32 @@
-MIT License
-
 Copyright (c) 2026 moomlight007
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+本作品采用知识共享 署名—非商业性使用 4.0 国际许可协议（Creative Commons
+Attribution-NonCommercial 4.0 International, CC BY-NC 4.0 International）进行许可。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+许可协议法律文本：
+https://creativecommons.org/licenses/by-nc/4.0/legalcode
+许可协议简明说明：
+https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## 你可以
+
+- 共享：在任何媒介以任何形式复制、发行本作品；
+- 演绎：修改、转换或以本作品为基础进行创作。
+
+## 你不能
+
+- 商业性使用：不得以商业目的使用本作品，包括但不限于出售、商用培训、
+  纳入付费产品或用于营利性商业活动。
+
+## 附加条件
+
+- **署名**：你必须给出适当署名，提供指向本许可协议的链接，并标明是否对
+  原作做了修改。你可以以任何合理方式署名，但不得暗示许可方为你或你的使用
+  方式背书。
+- **不附加额外限制**：你不得使用法律条款或技术措施限制他人依许可协议
+  本可获得的权利。
+
+## 免责声明
+
+本作品按现状提供，不提供任何明示或默示的担保。作品中的例题数据为讲义
+自编，公式与口径以教材与课程要求为准；使用者应自行核对计算结果。
