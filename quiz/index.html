@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>抽样调查 · 客观题检测</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>抽样调查 · 客观题检测</h1>
+    <p>判断、单选可点选判分；要点卡与计算思路卡按题号展开参考答案、识别信号与解题步骤，供复习核对。</p>
+  </header>
+
+  <div class="panel">
+    <div class="stats">
+      <span>判分题已答 <b id="stAnswered">0</b>/<span id="stTotal">0</span></span>
+      <span>答对 <b class="ok" id="stCorrect">0</b></span>
+      <span>正确率 <b id="stAcc">—</b></span>
+    </div>
+    <div class="filters">
+      <button class="active" data-f="all">全部</button>
+      <button data-f="tf">判断</button>
+      <button data-f="single">单选</button>
+      <button data-f="point">要点</button>
+      <button data-f="calc">计算</button>
+      <span class="sp"></span>
+      <button class="ghost" id="btnShuffle">乱序</button>
+      <button class="ghost" id="btnReset">重做本类</button>
+    </div>
+  </div>
+
+  <div id="list"></div>
+  <div class="foot">答案依据课程题库标注；解析与计算模板为教材口径补充，仅供复习核对。</div>
+</div>
+
+<script src="src/data/tf1.js"></script>
+<script src="src/data/tf2.js"></script>
+<script src="src/data/single.js"></script>
+<script src="src/data/point.js"></script>
+<script src="src/data/calc.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
