@@ -3,8 +3,8 @@ const TYPE_LABEL = {tf:"判断", single:"单选", point:"要点", calc:"计算"}
 const SCORED = new Set(["tf","single"]);
 let filter = "all";
 let order = QUESTIONS.map(q => q.id);
-const answers = {}; // id -> {val, correct}
-const openSet = new Set(); // 展开卡片 id
+const answers = {};
+const openSet = new Set();
 
 const $ = s => document.querySelector(s);
 
@@ -19,6 +19,22 @@ function isCorrect(q, val){
   if(q.type === "tf") return Boolean(val) === q.ans;
   if(q.type === "single") return val === q.ans;
   return false;
+}
+
+function esc(s){
+  return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+function fmt(s){
+  s = String(s == null ? "" : s);
+  if(!window.katex) return esc(s);
+  return s.split(/(\$[^$]+\$)/g).map(t => {
+    if(t.length >= 2 && t[0] === "$" && t[t.length-1] === "$"){
+      try{ return katex.renderToString(t.slice(1,-1), {throwOnError:false, displayMode:false}); }
+      catch(e){ return esc(t); }
+    }
+    return esc(t);
+  }).join("");
 }
 
 function render(){
@@ -38,8 +54,8 @@ function buildCard(q){
   const head = document.createElement("div");
   head.className = "qhead";
   const titleHtml = q.type === "calc"
-    ? `<div class="calc-title">${esc(q.title)}</div><div class="calc-signal">识别信号：${esc(q.signal)}</div>`
-    : `<div class="qtext">${esc(q.q)}</div>`;
+    ? `<div class="calc-title">${fmt(q.title)}</div><div class="calc-signal">识别信号：${fmt(q.signal)}</div>`
+    : `<div class="qtext">${fmt(q.q)}</div>`;
   head.innerHTML = `<span class="qno">${q.id+1}</span>
     <span class="badge ${q.type}">${TYPE_LABEL[q.type]}</span>
     <div style="flex:1">${titleHtml}</div>`;
@@ -69,7 +85,7 @@ function buildCard(q){
       const o = document.createElement("div");
       o.className = "opt";
       const letter = String.fromCharCode(65 + i);
-      o.innerHTML = `<span class="key">${letter}</span><span>${esc(op)}</span>`;
+      o.innerHTML = `<span class="key">${letter}</span><span>${fmt(op)}</span>`;
       if(ans){
         if(i === q.ans) o.classList.add("right");
         else if(i === ans.val) o.classList.add("wrong");
@@ -87,8 +103,8 @@ function buildCard(q){
   if(q.type === "point"){
     card.appendChild(buildReveal(q, () => {
       const box = document.createElement("div");
-      box.innerHTML = `<div class="ansbox"><div class="lab">参考答案</div><div>${esc(q.ans)}</div></div>
-        <div class="note">思路提示：${esc(q.note)}</div>`;
+      box.innerHTML = `<div class="ansbox"><div class="lab">参考答案</div><div>${fmt(q.ans)}</div></div>
+        <div class="note">思路提示：${fmt(q.note)}</div>`;
       return box;
     }));
   }
@@ -96,10 +112,10 @@ function buildCard(q){
   if(q.type === "calc"){
     card.appendChild(buildReveal(q, () => {
       const box = document.createElement("div");
-      const steps = q.steps.map(s => `<li>${esc(s)}</li>`).join("");
+      const steps = q.steps.map(s => `<li>${fmt(s)}</li>`).join("");
       box.innerHTML = `<ol class="steps">${steps}</ol>
-        <div class="formula"><div class="lab">核心公式</div><div>${esc(q.formula)}</div></div>
-        <div class="note">${esc(q.note)}</div>`;
+        <div class="formula"><div class="lab">核心公式</div><div>${fmt(q.formula)}</div></div>
+        <div class="note">${fmt(q.note)}</div>`;
       return box;
     }));
   }
@@ -116,12 +132,12 @@ function buildCard(q){
       let showAns;
       if(q.type === "tf") showAns = q.ans ? "正确" : "错误";
       else showAns = String.fromCharCode(65 + q.ans) + ". " + q.options[q.ans];
-      ansLine.innerHTML = "参考答案：" + esc(showAns);
+      ansLine.innerHTML = "参考答案：" + fmt(showAns);
       fb.appendChild(res); fb.appendChild(ansLine);
       if(q.note){
         const note = document.createElement("div");
         note.className = "note";
-        note.textContent = q.note;
+        note.innerHTML = fmt(q.note);
         fb.appendChild(note);
       }
     }
@@ -145,10 +161,6 @@ function buildReveal(q, fillFn){
   };
   wrap.appendChild(btn); wrap.appendChild(box);
   return wrap;
-}
-
-function esc(s){
-  return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 }
 
 function updateStats(){
