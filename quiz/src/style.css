@@ -1,0 +1,60 @@
+:root{
+    --bg:#f4f6f8; --card:#fff; --line:#e6eaef; --txt:#1f2733; --sub:#6b7684;
+    --accent:#2563eb; --ok:#16a34a; --bad:#dc2626; --warn:#d97706;
+    --tf:#7c3aed; --sg:#0891b2; --pt:#d97706; --cl:#0f766e;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--txt);font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.65;padding:24px 14px 60px}
+  .wrap{max-width:780px;margin:0 auto}
+  header.top{margin-bottom:18px}
+  header.top h1{font-size:22px;font-weight:700}
+  header.top p{color:var(--sub);font-size:13px;margin-top:4px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:16px}
+  .stats{display:flex;flex-wrap:wrap;gap:18px;font-size:14px}
+  .stats b{font-size:18px}
+  .stats .ok{color:var(--ok)} .stats .bad{color:var(--bad)}
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+  .filters .sp{flex:1}
+  button{font:inherit;cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:9px;padding:7px 13px;color:var(--txt);transition:all .15s}
+  button:hover{border-color:var(--accent);color:var(--accent)}
+  button.active{background:var(--accent);border-color:var(--accent);color:#fff}
+  button.ghost{background:#f7f9fb}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:14px}
+  .qhead{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+  .badge{flex:none;font-size:12px;font-weight:600;color:#fff;border-radius:6px;padding:2px 8px;margin-top:3px}
+  .badge.tf{background:var(--tf)} .badge.single{background:var(--sg)}
+  .badge.point{background:var(--pt)} .badge.calc{background:var(--cl)}
+  .qno{flex:none;font-weight:700;color:var(--sub);min-width:26px}
+  .qtext{flex:1;font-size:15.5px}
+  .calc-title{font-weight:700;font-size:15.5px;margin-bottom:6px}
+  .calc-signal{color:var(--sub);font-size:13.5px;margin-bottom:6px}
+  .opts{display:flex;flex-direction:column;gap:8px;margin:10px 0 4px}
+  .opt{display:flex;gap:10px;align-items:center;text-align:left;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}
+  .opt:hover{border-color:var(--accent)}
+  .opt.sel{border-color:var(--accent);background:#f0f5ff}
+  .opt.right{border-color:var(--ok);background:#f0fdf4}
+  .opt.wrong{border-color:var(--bad);background:#fef2f2}
+  .opt .key{flex:none;font-weight:700;color:var(--sub);width:18px}
+  .tfrow{display:flex;gap:10px;margin-top:10px}
+  .tfrow button{flex:1;padding:11px;font-weight:600}
+  .tfrow button.on-t{border-color:var(--ok);background:var(--ok);color:#fff}
+  .tfrow button.on-f{border-color:var(--bad);background:var(--bad);color:#fff}
+  .reveal{margin-top:10px}
+  .reveal-btn{background:#f7f9fb;border-color:var(--line);color:var(--accent);font-weight:600}
+  .reveal-btn.open{border-color:var(--accent);background:#f0f5ff}
+  .reveal-box{margin-top:12px;border-top:1px dashed var(--line);padding-top:12px;display:none}
+  .reveal-box.show{display:block}
+  .ansbox{background:#f7f9fb;border-left:3px solid var(--accent);border-radius:0 8px 8px 0;padding:10px 12px;font-size:14.5px}
+  .ansbox .lab{color:var(--sub);font-size:12px;margin-bottom:2px}
+  .note{color:var(--sub);font-size:13.5px;margin-top:8px}
+  .steps{margin:6px 0 0 2px;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+  .formula{margin-top:10px;background:#f7f9fb;border-radius:8px;padding:10px 12px;font-size:14px}
+  .formula .lab{color:var(--sub);font-size:12px;margin-bottom:2px}
+  .feedback{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;font-size:13.5px;display:none}
+  .feedback.show{display:block}
+  .feedback .res{font-weight:700;margin-bottom:4px}
+  .feedback .res.ok{color:var(--ok)} .feedback .res.bad{color:var(--bad)}
+  .feedback .ans{color:var(--txt)}
+  .feedback .note{color:var(--sub);margin-top:3px}
+  .empty{color:var(--sub);text-align:center;padding:30px}
+  .foot{color:var(--sub);font-size:12px;text-align:center;margin-top:20px}
