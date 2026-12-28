@@ -26,7 +26,7 @@ function esc(s){
 }
 
 function fmt(s){
-  s = String(s == null ? "" : s);
+  s = String(s == null ? "" : s).split("§").join(String.fromCharCode(92));
   if(!window.katex) return esc(s);
   return s.split(/(\$[^$]+\$)/g).map(t => {
     if(t.length >= 2 && t[0] === "$" && t[t.length-1] === "$"){
