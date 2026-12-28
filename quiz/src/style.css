@@ -58,3 +58,4 @@
   .feedback .note{color:var(--sub);margin-top:3px}
   .empty{color:var(--sub);text-align:center;padding:30px}
   .foot{color:var(--sub);font-size:12px;text-align:center;margin-top:20px}
+  .katex{font-size:1.05em}
