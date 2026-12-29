@@ -40,7 +40,7 @@
 - `tf`：`q` 题干，`ans` 为 `true` / `false`，`note` 解析。
 - `single`：`options` 选项数组，`ans` 为正确选项下标，`note` 解析。
 - `point`：`q` 题干，`ans` 参考答案，`note` 思路提示。
-- `calc`：`title` 卡名，`signal` 识别信号，`steps` 步骤数组，`formula` 核心公式，`note` 示例与易错点。
+- `calc`：`title` 卡名，`signal` 识别信号；`steps` 为通用步骤数组，部分卡片拆为 `tpl`（流程模板，符号与公式）与 `ex`（实际例题，题给数据与演算）两段；`formula` 核心公式，`note` 易错点与口径说明。
 - 各类题还带 `id`（题号索引，从 0 起）与 `page`（题库页码标注，可留空），不参与判分。
 - 含公式的字段以 `$...$` 包裹 LaTeX 表达式，由 `src/app.js` 中的 `fmt()` 还原并交给 KaTeX 渲染；源码数据中反斜杠以占位符 `§` 存储，避免转义折损。
 
