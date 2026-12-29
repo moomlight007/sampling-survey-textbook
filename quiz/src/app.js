@@ -112,10 +112,21 @@ function buildCard(q){
   if(q.type === "calc"){
     card.appendChild(buildReveal(q, () => {
       const box = document.createElement("div");
-      const steps = q.steps.map(s => `<li>${fmt(s)}</li>`).join("");
-      box.innerHTML = `<ol class="steps">${steps}</ol>
+      let inner;
+      if(q.tpl && q.ex){
+        const tpl = q.tpl.map(s => `<li>${fmt(s)}</li>`).join("");
+        const ex = q.ex.map(s => `<li>${fmt(s)}</li>`).join("");
+        inner = `<div class="partlab">流程模板</div><ol class="steps">${tpl}</ol>
+        <div class="formula"><div class="lab">核心公式</div><div>${fmt(q.formula)}</div></div>
+        <div class="partlab ex">实际例题</div><ol class="steps">${ex}</ol>
+        <div class="note">${fmt(q.note)}</div>`;
+      } else {
+        const steps = q.steps.map(s => `<li>${fmt(s)}</li>`).join("");
+        inner = `<ol class="steps">${steps}</ol>
         <div class="formula"><div class="lab">核心公式</div><div>${fmt(q.formula)}</div></div>
         <div class="note">${fmt(q.note)}</div>`;
+      }
+      box.innerHTML = inner;
       return box;
     }));
   }
