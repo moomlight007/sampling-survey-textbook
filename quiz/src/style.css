@@ -50,6 +50,8 @@
   .steps{margin:6px 0 0 2px;padding-left:20px;display:flex;flex-direction:column;gap:6px}
   .formula{margin-top:10px;background:#f7f9fb;border-radius:8px;padding:10px 12px;font-size:14px}
   .formula .lab{color:var(--sub);font-size:12px;margin-bottom:2px}
+  .partlab{font-weight:700;font-size:13px;margin:10px 0 4px;color:var(--cl)}
+  .partlab.ex{margin-top:12px}
   .feedback{margin-top:12px;border-top:1px dashed var(--line);padding-top:10px;font-size:13.5px;display:none}
   .feedback.show{display:block}
   .feedback .res{font-weight:700;margin-bottom:4px}
